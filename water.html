@@ -1,0 +1,85 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Intake</title>
+</head>
+<body>
+<h2>Water Intake Tracker</h2>
+<p id="waterCount">0 ml / 2000 ml</p>
+<button onclick="addWater()">+250 ml</button>
+
+<script>
+let water = 0;
+function addWater(){
+  water += 250;
+  if(water > 2000) water = 2000;
+  document.getElementById("waterCount").innerText = water + " ml / 2000 ml";
+}
+</script>
+</body>
+</html>  -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Water Intake</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding-top: 80px;
+      font-family: sans-serif;
+    }
+    .container {
+      max-width: 400px;
+      margin: auto;
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .bar {
+      width: 100%;
+      height: 20px;
+      background: #555;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+    .progress {
+    height: 100%;
+      width: 0%;
+      background: #f5a623;
+      border-radius: 5px;
+      transition: .4s;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Water Intake</h2>
+    <p id="waterText">0 ml / 2000 ml</p>
+
+    <div class="bar"><div class="progress" id="waterBar"></div></div>
+
+    <button class="service_btn" onclick="addWater()">+250 ml</button>
+  </div>
+
+  <script>
+    let water = 0;
+    function addWater(){
+      water += 250;
+      if(water > 2000) water = 2000;
+      document.getElementById('waterText').innerText = water + " ml / 2000 ml";
+      document.getElementById('waterBar').style.width = (water/2000)*100 + "%";
+    }
+  </script>
+
+</body>
+</html>

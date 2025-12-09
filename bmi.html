@@ -1,0 +1,86 @@
+<!--  <!DOCTYPE html>
+<html>
+<head>
+<title>BMI Calculator</title>
+</head>
+<body>
+<h2>BMI Calculator</h2>
+
+<input type="number" id="h" placeholder="Height in cm">
+<input type="number" id="w" placeholder="Weight in kg">
+<button onclick="calcBMI()">Check BMI</button>
+<p id="result"></p>
+
+<script>
+function calcBMI(){
+  let h = document.getElementById("h").value / 100;
+  let w = document.getElementById("w").value;
+  if(h > 0 && w > 0){
+    let bmi = (w / (h*h)).toFixed(1);
+    document.getElementById("result").innerText = "Your BMI: " + bmi;
+  }
+}
+</script>
+
+</body>
+</html>   -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding-top: 80px;
+      font-family: sans-serif;
+    }
+    .container {
+      max-width: 400px;
+      margin: auto;
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>BMI Calculator</h2>
+    <input type="number" id="h" placeholder="Height in cm">
+    <input type="number" id="w" placeholder="Weight in kg">
+
+    <button class="service_btn" onclick="calcBMI()">Check BMI</button>
+    
+    <p id="result"></p>
+  </div>
+
+  <script>
+    function calcBMI(){
+      let h = document.getElementById("h").value / 100;
+      let w = document.getElementById("w").value;
+      if(h > 0 && w > 0){
+        let bmi = (w / (h * h)).toFixed(1);
+        let msg = "Your BMI: " + bmi;
+        document.getElementById("result").innerText = msg;
+      }
+    }
+  </script>
+
+</body>
+</html>
+
+
